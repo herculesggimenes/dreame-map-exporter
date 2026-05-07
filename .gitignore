@@ -1,0 +1,29 @@
+# Local Home Assistant / Docker config
+config/
+home-assistant*/
+
+# Exported maps can contain private home layout data
+output/
+dreame_export/output/
+*.dxf
+*.png
+*.jpg
+*.jpeg
+*.bin
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# macOS / editor
+.DS_Store
+*.swp

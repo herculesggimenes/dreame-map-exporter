@@ -1,0 +1,12 @@
+services:
+  home-assistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    container_name: dreame-map-exporter-ha
+    ports:
+      - "8123:8123"
+    volumes:
+      - ./config:/config
+      - ./dreame_export:/config/dreame_export
+    environment:
+      - TZ=${TZ:-America/Los_Angeles}
+
